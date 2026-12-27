@@ -1,5 +1,5 @@
 {
-  "release": "v0.1.7",
+  "release": "v0.1.8",
   "components": [
     {
       "id": "sysc-shell",
@@ -69,15 +69,15 @@
     },
     {
       "id": "sysc-terminal",
-      "tag": "v0.3.1",
+      "tag": "v0.3.3",
       "binary_only": true,
       "binaries": [
         {
           "name": "sysc-terminal",
           "assets": {
             "amd64": {
-              "url": "https://github.com/Nomadcxx/sysc-terminal/releases/download/v0.3.1/sysc-terminal",
-              "sha256": "177be5bd0edd6dd3819df28c200a53d0703bea21edbaf7c4b6eac2cc57bc179d"
+              "url": "https://github.com/Nomadcxx/sysc-terminal/releases/download/v0.3.3/sysc-terminal",
+              "sha256": "7d999dac93bd67fb08b0b29cb13dd52559c35c9ef176d180aca8de227ecf9865"
             }
           }
         }
