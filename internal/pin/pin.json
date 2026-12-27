@@ -1,17 +1,17 @@
 {
-  "release": "v0.1.6",
+  "release": "v0.1.7",
   "components": [
     {
       "id": "sysc-shell",
-      "tag": "v0.2.3",
+      "tag": "v0.4.0",
       "unit": "sysc-shell.service",
       "binaries": [
         {
           "name": "sysc-shell",
           "assets": {
             "amd64": {
-              "url": "https://github.com/Nomadcxx/sysc-shell/releases/download/v0.2.3/sysc-shell",
-              "sha256": "09a0d84daef679b858cf08dd4c1d67b2387980617aa491a7e540828ff878af31"
+              "url": "https://github.com/Nomadcxx/sysc-shell/releases/download/v0.4.0/sysc-shell",
+              "sha256": "f2b7fa0bd1bb2ccba6c505d2cf747394a2f98656c07b271d30e6f0c9d8a8effa"
             }
           }
         }
@@ -35,15 +35,15 @@
     },
     {
       "id": "sysc-walls",
-      "tag": "v1.4.1",
+      "tag": "v1.5.0",
       "unit": "sysc-walls.service",
       "binaries": [
         {
           "name": "sysc-walls-daemon",
           "assets": {
             "amd64": {
-              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.4.1/sysc-walls-daemon",
-              "sha256": "96bb07b98f632b033be808d765ced0e356486ee4f1cffcebff5318bbb02cf761"
+              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.5.0/sysc-walls-daemon",
+              "sha256": "5e8e33a21bb902af8b2fd4f5f3c1b43373525e3e2cb2910b6c9ecacdd53e164f"
             }
           }
         },
@@ -51,8 +51,8 @@
           "name": "sysc-walls-client",
           "assets": {
             "amd64": {
-              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.4.1/sysc-walls-client",
-              "sha256": "517b96962b7684c19c991fb4c0d7740000fbab23b9e882fe29618f9e5bab9eec"
+              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.5.0/sysc-walls-client",
+              "sha256": "84d4fe0602d7e76428c0a5e8c7cc3e2631e2cd3c88e879f15f5cffe5f433065c"
             }
           }
         },
@@ -60,8 +60,8 @@
           "name": "sysc-walls-display",
           "assets": {
             "amd64": {
-              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.4.1/sysc-walls-display",
-              "sha256": "bd7ef65fe5b0a5888146fac6614953544aeaaef5f26a0b504296a2e385748ab8"
+              "url": "https://github.com/Nomadcxx/sysc-walls/releases/download/v1.5.0/sysc-walls-display",
+              "sha256": "3139cfcd08968efecc8da11602b41377f72e49a318459d8ee57002205fb8387a"
             }
           }
         }

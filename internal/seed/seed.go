@@ -32,7 +32,7 @@ type Answers struct {
 	Location     string
 }
 
-// defaultRight is the right bar section from sysc-shell v0.2.3
+// defaultRight is the right bar section from sysc-shell v0.4.0
 // config.Default(), which has no weather item because weather requires
 // configured coordinates. Notifications stays last, as the shell keeps it.
 var defaultRight = []any{
