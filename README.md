@@ -113,7 +113,7 @@ install -m 755 "$download_dir/sysc-linux-amd64" "$HOME/.local/bin/sysc" &&
 ```
 
 Continue only if the checksum reports `sysc-linux-amd64: OK`. Replace
-`latest/download` with `download/v0.1.6` to pin a release. The commands below
+`latest/download` with `download/v0.1.7` to pin a release. The commands below
 use `~/.local/bin/sysc`.
 
 ### Manual source checkout
@@ -189,13 +189,13 @@ Config, state, and data paths follow absolute `XDG_CONFIG_HOME`,
 ## What the installer installs
 
 The [suite pin](internal/pin/pin.json) records component versions
-and checksums. The `v0.1.6` installer pin includes the components below:
+and checksums. The `v0.1.7` installer pin includes the components below:
 
 | Component | Version | Role |
 |---|---|---|
-| [sysc-shell](https://github.com/Nomadcxx/sysc-shell) | v0.2.3 | Desktop bar, panels, and plugins |
+| [sysc-shell](https://github.com/Nomadcxx/sysc-shell) | v0.4.0 | Desktop bar, panels, and plugins |
 | [sysc-clipboard](https://github.com/Nomadcxx/sysc-clipboard) | v0.1.4 | Clipboard history |
-| [sysc-walls](https://github.com/Nomadcxx/sysc-walls) | v1.4.1 | Idle screensaver |
+| [sysc-walls](https://github.com/Nomadcxx/sysc-walls) | v1.5.0 | Idle screensaver |
 | [sysc-notify](https://github.com/Nomadcxx/sysc-notify) | v0.1.2 | Notifications |
 | [sysc-tray](https://github.com/Nomadcxx/sysc-tray) | v0.1.3 | StatusNotifierItem tray |
 | [sysc-lock](https://github.com/Nomadcxx/sysc-lock) | v0.1.4 | Session lock owner |
