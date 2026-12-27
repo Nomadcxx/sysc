@@ -1,13 +1,13 @@
 ---
 title: Suite pins
-description: Component releases, user units and architecture in the SYSC v0.1.7 installer pin.
+description: Component releases, user units and architecture in the SYSC v0.1.8 installer pin.
 ---
 
-## SYSC v0.1.7 suite pins
+## SYSC v0.1.8 suite pins
 
-The installer embeds this component set in its v0.1.7 binary. It downloads the listed amd64 release assets over HTTPS and verifies their SHA-256 values from the [pin manifest](https://github.com/Nomadcxx/sysc/blob/v0.1.7/internal/pin/pin.json).
+The installer embeds this component set in its v0.1.8 binary. It downloads the listed amd64 release assets over HTTPS and verifies their SHA-256 values from the [pin manifest](https://github.com/Nomadcxx/sysc/blob/v0.1.8/internal/pin/pin.json).
 
-The v0.1.7 pin installs sysc-terminal v0.3.1 as a managed wallpaper executable, seeds tray presentation in a new config when sysc-tray installs, and leaves plugin installation to the shell's catalog.
+The v0.1.8 pin installs sysc-terminal v0.3.3 as a managed wallpaper executable, seeds tray presentation in a new config when sysc-tray installs, and leaves plugin installation to the shell's catalog.
 
 ## Enabled user services
 
@@ -20,7 +20,7 @@ The v0.1.7 pin installs sysc-terminal v0.3.1 as a managed wallpaper executable, 
 
 ## Disabled and optional
 
-- **sysc-terminal v0.3.1:** a binary-only component; the shell manages its wallpaper processes and it has no user unit.
+- **sysc-terminal v0.3.3:** a binary-only component; the shell manages its wallpaper processes and it has no user unit.
 - **gSlapper v1.5.3:** an optional package; SYSC installs it only when it is missing.
 
 All enabled component binary assets in this pin are amd64. SYSC also publishes an arm64 installer executable, but the installer refuses to install this suite on arm64.
